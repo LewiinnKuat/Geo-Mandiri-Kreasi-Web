@@ -1,0 +1,732 @@
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --bg: #16171d;
+    --border: #2e303a;
+    --code-bg: #1f2028;
+    --accent: #c084fc;
+    --accent-bg: rgba(192, 132, 252, 0.15);
+    --accent-border: rgba(192, 132, 252, 0.5);
+    --social-bg: rgba(47, 48, 58, 0.5);
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+
+/* ==========================================================================
+   GAYA RESPONSIF UNTUK NAVBAR (DESKTOP & MOBILE)
+   ========================================================================== */
+
+/* Pengaturan Dasar Navbar (Desktop) */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 4%;
+  background-color: #fff3cd; /* Warna krem kuning khas Geo Mandiri */
+  position: relative;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img {
+  height: 46px;
+  width: auto;
+}
+
+.logo-text-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-size: 17px;
+  fontWeight: 700;
+  letter-spacing: 0.3px;
+  color: #000000;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.tagline {
+  font-size: 10.5px;
+  font-style: italic;
+  margin-top: 1px;
+  color: #021bff;
+}
+
+/* Menu Navigasi Desktop */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: #333333;
+  font-weight: 600;
+  font-size: 14.5px;
+  transition: color 0.2s ease;
+}
+
+.nav-menu li a:hover {
+  color: #021bff;
+}
+
+/* Tombol Aksi "Daftar Sekarang" */
+.nav-menu .nav-cta {
+  background-color: #000000;
+  color: #ffffff !important;
+  padding: 9px 20px;
+  border-radius: 25px;
+  font-weight: 700 !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-menu .nav-cta:hover {
+  background-color: #222222;
+  transform: translateY(-1px);
+}
+
+/* Sembunyikan Tombol Hamburger di Desktop */
+.hamburger-menu {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.hamburger-menu .bar {
+  height: 3px;
+  width: 100%;
+  background-color: #000000;
+  border-radius: 4px;
+  transition: all 0.3s ease-in-out;
+}
+
+
+/* --- ATURAN MEDIA QUERY UNTUK HANDPHONE (MAKSIMAL 768PX) --- */
+@media screen and (max-width: 768px) {
+  /* Munculkan tombol hamburger di HP */
+  .hamburger-menu {
+    display: flex;
+  }
+
+  /* Animasi transformasi Hamburger menjadi simbol silang (X) */
+  .hamburger-menu.active .bar:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+  }
+  .hamburger-menu.active .bar:nth-child(2) {
+    opacity: 0;
+  }
+  .hamburger-menu.active .bar:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+  }
+
+  /* Ubah menu horizontal menjadi menu dropdown vertikal tersembunyi */
+  .nav-menu {
+    position: absolute;
+    top: 100%; /* Menempel tepat di bawah batas navbar */
+    left: 0;
+    width: 100%;
+    background-color: #fff3cd;
+    flex-direction: column;
+    gap: 0;
+    padding: 0;
+    max-height: 0; /* Menyembunyikan menu mampat ke atas */
+    overflow: hidden;
+    transition: max-height 0.35s ease-in-out, padding 0.3s ease;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.08);
+  }
+
+  /* Pemicu ketika hamburger menu aktif (diklik) */
+  .nav-menu.active {
+    max-height: 320px; /* Batas tinggi menu meluncur ke bawah */
+    padding: 15px 0 25px 0;
+  }
+
+  .nav-menu li {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Link menu vertikal di HP */
+  .nav-menu li a {
+    display: block;
+    padding: 14px 0;
+    width: 100%;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+  }
+
+  /* Mengembalikan tombol pendaftaran agar proporsional di tengah layar HP */
+  .nav-menu li .nav-cta {
+    margin: 15px auto 0 auto;
+    width: 75%;
+    border-bottom: none;
+  }
+}
+.about-section {
+  padding: 60px 0;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none !important;
+  position: relative;
+  z-index: 1;
+}
+
+.about-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('./assets/konsultasi.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.12;
+  z-index: -1;
+}
+
+/* Pembungkus Grid Dua Kolom */
+.about-container {
+  max-width: 100%;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr; /* Teks di kiri (lebih lebar), gambar di kanan */
+  gap: 50px;
+  align-items: center;
+}
+
+/* Sisi Kiri: Pastikan semua elemen di dalamnya rata kiri sempurna */
+.about-text-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Ini kunci agar semua sub-elemen berbaris rapi di ujung kiri */
+  text-align: left;
+}
+
+/* Label Badge Mini di atas judul */
+.about-badge {
+  display: inline-block;
+  color: #021bff;
+  font-size: 12px;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+/* Judul Utama: Dipastikan rata kiri */
+.about-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #111111;
+  margin: 0 0 20px 0;
+  text-align: left; /*judul berada di ujung kiri */
+  line-height: 1.3;
+}
+
+/* Isi Paragraf */
+.about-content p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #495057;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+/* Baris Statistik di bagian bawah */
+.about-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 25px;
+  border-top: 1px solid #eaeaea;
+  padding-top: 20px;
+  width: 100%; /* Memenuhi area teks sisi kiri */
+}
+
+.stat-item {
+  text-align: left;
+}
+
+.stat-item h3 {
+  font-size: 18px;
+  color: #021bff;
+  margin: 0 0 4px 0;
+  font-weight: 700;
+}
+
+.stat-item p {
+  font-size: 13px;
+  color: #6c757d;
+  margin: 0;
+}
+
+/* Sisi Kanan: Pembungkus Gambar */
+.about-image-side {
+  display: flex;
+  justify-content: center;
+}
+
+.image-card {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+}
+
+.about-img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  display: block;
+}
+
+/* Responsive saat dibuka di HP */
+@media (max-width: 991px) {
+  .about-container {
+    grid-template-columns: 1fr; /* Menjadi 1 kolom, gambar pindah ke bawah teks */
+    gap: 35px;
+  }
+  .about-title {
+    font-size: 26px;
+  }
+}
+
+.k3-section {
+  padding: 60px 0;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none !important;
+  position: relative;
+  z-index: 1;
+}
+
+.k3-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('./assets/logok3.jpg');
+  background-size: 70%;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.12;
+  z-index: -1;
+}
+
+.k3-container {
+  max-width: 100%;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  gap: 50px;
+  align-items: center;
+}
+
+.k3-text-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.k3-title {
+  font-size: 25px;
+  font-weight: 800;
+  color: #111111;
+  margin: 0 0 20px 0;
+  text-align: left; /* judul berada di ujung kiri */
+  line-height: 1.3;
+  margin-bottom: 34px;
+}
+
+.k3-title-2 {
+  font-size: 18px;
+  font-weight: 800;
+  color: #111111;
+  margin: 0 0 20px 0;
+  text-align: left; /* judul berada di ujung kiri */
+  line-height: 1.3;
+  margin-top: 0px;
+  margin-bottom: 24px;
+}
+
+.k3-content p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #495057;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.k3-list {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #495057;
+  text-align: left;
+  padding-left: 20px; /* Agar angka menjorok rapi */
+  list-style-type: decimal;
+}
+
+.k3-list li {
+  margin-bottom: 8px; /* Jarak antar poin regulasi */
+}
+
+.program-section {
+  padding: 60px 0;
+  background-color: #636645;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none !important;
+  position: relative;
+  z-index: 1;
+}
+
+.program-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('./assets/logogeomandiri.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.19;
+  z-index: -1;
+}
+
+.program-container {
+  width: 100%;
+  max-width: 1080px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px; /* Jarak antar blok tabel atas dan bawah */
+}
+
+.program-block {
+  text-align: center;
+}
+
+.program-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+  text-align: left;
+  margin-bottom: 12px;
+}
+
+.program-subtitle {
+  font-size: 14px;
+  color: #cbd5e1;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+/* Pembungkus tabel agar sudut lengkung luarnya bekerja sempurna */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+.program-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(5px);
+}
+
+/* Header Tabel (Gelap Pekat) */
+.program-table thead tr {
+  background-color: #1e293b;
+}
+
+.program-table th {
+  padding: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Isi Tabel */
+.program-table td {
+  padding: 18px 16px;
+  text-align: center;
+  vertical-align: middle;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.program-table .text-bold {
+  font-weight: 600;
+}
+
+/* Tombol Daftar (Warna Toska / Cyan Modern) */
+.btn-daftar {
+  background-color: #00dfa2;
+  color: #000000;
+  border: none;
+  padding: 8px 20px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100%;
+  max-width: 90px;
+}
+
+.btn-daftar:hover {
+  background-color: #00f5b4;
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(0, 223, 162, 0.4);
+}
+
+.jadwal-section {
+  padding: 40px 0;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.jadwal-container {
+  width: 100%;
+  padding: 0 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Aturan Bar Filter Atas */
+.jadwal-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 20px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+
+.filter-tahun {
+  font-size: 16px;
+  font-weight: 500;
+  color: #111111 !important;
+}
+
+.filter-tahun strong {
+  font-weight: 700;
+  font-size: 18px;
+  margin-left: 5px;
+}
+
+.dropdown-tahun {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: 2px solid #b5b5b5;
+  border-radius: 6px;
+  background-color: #ffffff;
+  cursor: pointer;
+  outline: none;
+  color: #111111;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.download-link {
+  color: #ff9f1c;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.download-link:hover {
+  color: #e08600;
+  text-decoration: underline;
+}
+
+/* Pembungkus Tabel Responsif agar bisa di-scroll ke kanan di HP */
+.jadwal-table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #b5b5b5;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.jadwal-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px; 
+  color: #222222;
+  background-color: #ffffff;
+  min-width: 1000px;
+}
+
+/* Header Tabel Warna Krem Halus */
+.jadwal-table th {
+  background-color: #f7ebd3; 
+  color: #000000;
+  font-weight: 700;
+  padding: 12px 8px;
+  border: 1px solid #b5b5b5;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* Sel Baris Data */
+.jadwal-table td {
+  padding: 12px 8px;
+  border: 1px solid #b5b5b5;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 1.4;
+}
+
+/* Belang-belang Kolom / Efek Zebra untuk Memudahkan Pembacaan Data */
+.jadwal-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+/* Utilitas Perataan Teks */
+.jadwal-table .text-left {
+  text-align: left;
+  padding-left: 12px;
+}
+
+.jadwal-table .font-semibold {
+  font-weight: 600;
+  color: #111111;
+}
+
+/* Responsif Padding Layar */
+@media (max-width: 768px) {
+  .jadwal-container {
+    padding: 0 15px;
+  }
+}
