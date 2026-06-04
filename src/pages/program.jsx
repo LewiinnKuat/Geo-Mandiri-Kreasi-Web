@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 function Program() {
   return (
@@ -27,7 +28,9 @@ function Program() {
                   <td>12 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -58,7 +61,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -90,7 +95,9 @@ function Program() {
                   <td>12 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -102,7 +109,9 @@ function Program() {
                   <td>6 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -114,7 +123,9 @@ function Program() {
                   <td>7 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -126,7 +137,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -138,7 +151,9 @@ function Program() {
                   <td>3 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -150,7 +165,9 @@ function Program() {
                   <td>3 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -182,7 +199,9 @@ function Program() {
                   <td>3 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -194,7 +213,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -208,7 +229,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -238,7 +261,9 @@ function Program() {
                   <td>3 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -250,7 +275,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -262,7 +289,9 @@ function Program() {
                   <td>6 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -274,7 +303,9 @@ function Program() {
                   <td>4 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -304,7 +335,9 @@ function Program() {
                   <td>18 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -316,7 +349,9 @@ function Program() {
                   <td>7 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -346,7 +381,9 @@ function Program() {
                   <td>12 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -358,7 +395,9 @@ function Program() {
                   <td>6 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -370,7 +409,9 @@ function Program() {
                   <td>6 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -402,7 +443,9 @@ function Program() {
                   <td>7 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -416,7 +459,9 @@ function Program() {
                   <td>7 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -430,7 +475,9 @@ function Program() {
                   <td>6 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -444,7 +491,9 @@ function Program() {
                   <td>3 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -475,7 +524,9 @@ function Program() {
                   <td>9 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -487,7 +538,9 @@ function Program() {
                   <td>7 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -499,7 +552,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -511,7 +566,9 @@ function Program() {
                   <td>4 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -545,7 +602,9 @@ function Program() {
                   <td>25 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -559,7 +618,9 @@ function Program() {
                   <td>9 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -571,7 +632,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -583,7 +646,9 @@ function Program() {
                   <td>4 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -595,7 +660,9 @@ function Program() {
                   <td>3 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -607,7 +674,9 @@ function Program() {
                   <td>4 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -619,7 +688,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -631,7 +702,9 @@ function Program() {
                   <td>4 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -643,7 +716,9 @@ function Program() {
                   <td>3 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -655,7 +730,9 @@ function Program() {
                   <td>4 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -667,7 +744,9 @@ function Program() {
                   <td>3 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -679,7 +758,9 @@ function Program() {
                   <td>4 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -693,7 +774,9 @@ function Program() {
                   <td>3 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -705,7 +788,9 @@ function Program() {
                   <td>3 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -737,7 +822,9 @@ function Program() {
                   <td>25 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -751,7 +838,9 @@ function Program() {
                   <td>9 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -765,7 +854,9 @@ function Program() {
                   <td>4 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -779,7 +870,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -793,7 +886,9 @@ function Program() {
                   <td>4 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -805,7 +900,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -817,7 +914,9 @@ function Program() {
                   <td>4 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -851,7 +950,9 @@ function Program() {
                   <td>25 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -863,7 +964,9 @@ function Program() {
                   <td>9 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -877,7 +980,9 @@ function Program() {
                   <td>9 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -889,7 +994,9 @@ function Program() {
                   <td>6 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -901,7 +1008,9 @@ function Program() {
                   <td>4 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -931,7 +1040,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -943,7 +1054,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -955,7 +1068,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -967,7 +1082,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -979,7 +1096,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -991,7 +1110,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -1005,7 +1126,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -1019,7 +1142,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
@@ -1033,7 +1158,9 @@ function Program() {
                   <td>5 Hari</td>
                   <td>Kemnaker</td>
                   <td>
-                    <button className="btn-daftar">Daftar</button>
+                    <Link to="/pendaftaran">
+                      <button className="btn-daftar">Daftar</button>
+                    </Link>
                   </td>
                 </tr>
               </tbody>
